@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="pixel-banner-v2.gif" width="600" alt="banner"/>
+<img src="https://github.com/SaadiyahCodes/SaadiyahCodes/blob/main/pixel-banner.gif" width="600" alt="banner"/>
 
 # Hey, I'm Saadiyah
 
