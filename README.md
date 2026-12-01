@@ -10,8 +10,6 @@
 
 </div>
 
-<br/>
-
 ### <img src="https://img.icons8.com/fluency/48/user-male-circle.png" width="26" align="top"/> About me
 
 CS grad (Big Data & AI) who loves making data **fast, clean and useful**.
@@ -19,19 +17,15 @@ I've built terabyte-scale geospatial pipelines for ML on AWS, and I'm now growin
 
 i enjoy:</br>
 <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="20" align="top"/> turning raw data into insights people can act on  
-<img src="https://img.icons8.com/fluency/48/data-configuration.png" width="20" align="top"/> building data pipelines that scale (and don't crash at 3am)  
+<img src="https://img.icons8.com/fluency/48/data-configuration.png" width="20" align="top"/> building data pipelines that scale  
 <img src="https://img.icons8.com/fluency/48/rocket.png" width="20" align="top"/> building meaningful applications (fullstack/AI/data)  
 <img src="https://img.icons8.com/fluency/48/handshake.png" width="20" align="top"/> leading communities / taking initiative to spark change  
 
-<br/>
-
 ### <img src="https://img.icons8.com/fluency/48/graduation-cap.png" width="26" align="top"/> Currently
 
-- Taking a 30-hour SQL / data analytics course (Data With Baraa)
-- Building my first end-to-end data analysis project (dashboard coming soon)
+- Refining SQL through advanced courses and practice tests
+- Building an end-to-end data analysis project (dashboard coming soon)
 - Exploring Databricks + lakehouse workflows
-
-<br/>
 
 ### <img src="https://img.icons8.com/fluency/48/wrench.png" width="26" align="top"/> Languages & Tools
 
@@ -82,16 +76,12 @@ i enjoy:</br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" alt="figma"/>
 </p>
 
-<br/>
-
 ### <img src="https://img.icons8.com/fluency/48/database.png" width="26" align="top"/> Data Work
 
-**Geospatial ML Data Pipeline** *(Data Engineering Intern @ FortyGuard, company code is private)*  
+**Geospatial ML Data Pipeline** *(Data Engineering Intern @ FortyGuard)*  
 Built the training-data pipeline for a CONUS temperature-downscaling model: 9 raster/vector sources merged onto vehicle observations at ~30 m resolution, with DuckDB, Dask, Zarr and AWS.
 
 **Data Analysis Project** — *coming soon: SQL + dashboard, end to end*
-
-<br/>
 
 ### <img src="https://img.icons8.com/fluency/48/rocket.png" width="26" align="top"/> Projects I've Built
 
@@ -99,13 +89,10 @@ Built the training-data pipeline for a CONUS temperature-downscaling model: 9 ra
 - **StarProfs** – A RAG-based chat app that matches students with professors from Rate My Professor using Pinecone.
 - **UAE INTL Opportunities** – A github repository with opportunities for students in the UAE and global.
 
-<br/>
-
 ### <img src="https://img.icons8.com/fluency/48/handshake.png" width="26" align="top"/> Beyond code
 
 Founded and led the **UOWD Life Skills Society** (30+ member team, 200+ student community) and contributed to the UOWD Tech Club.
 
-<br/>
 
 <details>
   <summary>GitHub Stats</summary>
