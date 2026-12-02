@@ -12,9 +12,9 @@
 
 ### <img src="https://img.icons8.com/fluency/48/user-male-circle.png" width="26" align="top"/> About me
 
-CS grad (Big Data & AI) who loves discovering business **insights** through **data**.
-I've built terabyte-scale geospatial pipelines for ML on AWS, and I'm now growing my **data analysis** side with SQL, dashboards and storytelling.
-Open to opportunities in **data analysis / data eng / related** ⋆˙⟡
+CS grad (Big Data & AI) who loves discovering business **insights** through **data**.  
+I've built geospatial pipelines for ML on AWS, and I'm growing my **data analysis** side with dashboards and storytelling.  
+➭ Open to opportunities in **data analysis / data eng / related**  ⋆˙⟡  
 
 i enjoy:</br>
 <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="20" align="top"/> turning raw data into insights people can act on  
@@ -24,9 +24,9 @@ i enjoy:</br>
 
 ### <img src="https://img.icons8.com/fluency/48/graduation-cap.png" width="26" align="top"/> Currently
 
-- Refining SQL through advanced courses and practice tests
+- Practicing advanced SQL
 - Building an end-to-end data analysis project (dashboard coming soon)
-- Exploring Databricks + lakehouse workflows
+- Exploring Databricks
 
 ### <img src="https://img.icons8.com/fluency/48/wrench.png" width="26" align="top"/> Languages & Tools
 
@@ -80,7 +80,7 @@ i enjoy:</br>
 ### <img src="https://img.icons8.com/fluency/48/database.png" width="26" align="top"/> Data Work
 
 **Geospatial ML Data Pipeline** *(Data Engineering Intern @ FortyGuard)*  
-Built the training-data pipeline for a CONUS temperature-downscaling model: 9 raster/vector sources merged onto vehicle observations at ~30 m resolution, with DuckDB, Dask, Zarr and AWS.
+Built the training-data pipeline for a temperature-downscaling model: 9 raster/vector data sources processed with DuckDB, Dask, Zarr and AWS.
 
 **Data Analysis Project** — *coming soon: SQL + dashboard, end to end*
 
@@ -92,7 +92,8 @@ Built the training-data pipeline for a CONUS temperature-downscaling model: 9 ra
 
 ### <img src="https://img.icons8.com/fluency/48/handshake.png" width="26" align="top"/> Beyond code
 
-Founded and led the **UOWD Life Skills Society** (30+ member team, 200+ student community) and contributed to the UOWD Tech Club.
+Founded and led the **UOWD Life Skills Society** (30+ member team, 200+ student community).  
+Past backend developer at UOWD Tech Club.
 
 
 <details>
