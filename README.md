@@ -12,8 +12,9 @@
 
 ### <img src="https://img.icons8.com/fluency/48/user-male-circle.png" width="26" align="top"/> About me
 
-CS grad (Big Data & AI) who loves making data **fast, clean and useful**.
+CS grad (Big Data & AI) who loves discovering business **insights** through **data**.
 I've built terabyte-scale geospatial pipelines for ML on AWS, and I'm now growing my **data analysis** side with SQL, dashboards and storytelling.
+Open to opportunities in **data analysis / data eng / related** ⋆˙⟡
 
 i enjoy:</br>
 <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="20" align="top"/> turning raw data into insights people can act on  
