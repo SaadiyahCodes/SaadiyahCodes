@@ -5,7 +5,7 @@
 # Hey, I'm Saadiyah
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2500&pause=1000&color=835289&center=true&vCenter=true&width=420&height=40&lines=Data+Analysis;Data+Engineering" alt="Data Analysis | Data Engineering"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2500&pause=1000&color=835289&center=true&vCenter=true&width=420&height=40&lines=Data+Analysis;Data+Engineering;Software+Development" alt="Data Analysis | Data Engineering"/>
 </a>
 
 </div>
