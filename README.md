@@ -14,7 +14,7 @@
 
 CS grad (Big Data & AI) who loves discovering business **insights** through **data**.  
 I've built geospatial pipelines for ML on AWS, and I'm growing my **data analysis** side with dashboards and storytelling.  
-➭ Open to opportunities in **data analysis / data eng / related**  ⋆˙⟡  
+➭ Open to opportunities in **data analysis / data engineering / related**  ⋆˙⟡  
 
 i enjoy:</br>
 <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="20" align="top"/> turning raw data into insights people can act on  
