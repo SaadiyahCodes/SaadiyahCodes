@@ -82,7 +82,7 @@ i enjoy:</br>
 **Geospatial ML Data Pipeline** *(Data Engineering Intern @ FortyGuard)*  
 Built the training-data pipeline for a temperature-downscaling model: 9 raster/vector data sources processed with DuckDB, Dask, Zarr and AWS.
 
-**Data Analysis Project** — *coming soon: SQL + dashboard, end to end*
+**Data Analysis Project** — *coming soon: Power BI dashboard*
 
 ### <img src="https://img.icons8.com/fluency/48/rocket.png" width="26" align="top"/> Projects I've Built
 
