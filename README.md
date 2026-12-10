@@ -10,7 +10,7 @@
 
 </div>
 
-### <img src="https://img.icons8.com/fluency/48/user-male-circle.png" width="26" align="top"/> About me
+### About me
 
 CS grad (Big Data & AI) who loves discovering business **insights** through **data**.  
 I've built geospatial pipelines for ML on AWS, and I'm growing my **data analysis** side with dashboards and storytelling.  
@@ -22,13 +22,13 @@ i enjoy:</br>
 <img src="https://img.icons8.com/fluency/48/rocket.png" width="20" align="top"/> building meaningful applications (fullstack/AI/data)  
 <img src="https://img.icons8.com/fluency/48/handshake.png" width="20" align="top"/> leading communities / taking initiative to spark change  
 
-### <img src="https://img.icons8.com/fluency/48/graduation-cap.png" width="26" align="top"/> Currently
+### Currently
 
-- Practicing advanced SQL
+- Practicing advanced SQL & Python
 - Building an end-to-end data analysis project (dashboard coming soon)
 - Exploring Databricks
 
-### <img src="https://img.icons8.com/fluency/48/wrench.png" width="26" align="top"/> Languages & Tools
+### Languages & Tools
 
 **Data Engineering**
 
@@ -77,20 +77,20 @@ i enjoy:</br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" alt="figma"/>
 </p>
 
-### <img src="https://img.icons8.com/fluency/48/database.png" width="26" align="top"/> Data Work
+### Data Work
 
 **Geospatial ML Data Pipeline** *(Data Engineering Intern @ FortyGuard)*  
 Built the training-data pipeline for a temperature-downscaling model: 9 raster/vector data sources processed with DuckDB, Dask, Zarr and AWS.
 
 **Data Analysis Project** — *coming soon: Power BI dashboard*
 
-### <img src="https://img.icons8.com/fluency/48/rocket.png" width="26" align="top"/> Projects I've Built
+### Projects I've Built
 
 - **Gusto** – A customer experience layer for restaurant platforms with multilingual and voice support for accessibility and focus on allergen safety. Includes an analytics dashboard for restaurant admins.
 - **StarProfs** – A RAG-based chat app that matches students with professors from Rate My Professor using Pinecone.
 - **UAE INTL Opportunities** – A github repository with opportunities for students in the UAE and global.
 
-### <img src="https://img.icons8.com/fluency/48/handshake.png" width="26" align="top"/> Beyond code
+### Beyond code
 
 Founded and led the **UOWD Life Skills Society** (30+ member team, 200+ student community).  
 Past backend developer at UOWD Tech Club.
