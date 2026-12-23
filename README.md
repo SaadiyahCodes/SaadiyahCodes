@@ -82,7 +82,7 @@ i enjoy:</br>
 **Geospatial ML Data Pipeline** *(Data Engineering Intern @ FortyGuard)*  
 Built the training-data pipeline for a temperature-downscaling model: 9 raster/vector data sources processed with DuckDB, Dask, Zarr and AWS.
 
-**Data Analysis Project** — [Job Market Analysis](https://github.com/SaadiyahCodes/jobmarket-data-analysis)
+**Data Analysis Project** — [Job Market Analysis](https://github.com/SaadiyahCodes/jobmarket-data-analysis)  
 A complete data analysis workflow from requirements analysis, data ingestion using API, cleaning & processing (Python), analysis and visualization (Power BI).
 
 ### Projects I've Built
@@ -94,7 +94,9 @@ A complete data analysis workflow from requirements analysis, data ingestion usi
 ### Beyond code
 
 Founded and led the **UOWD Life Skills Society** (30+ member team, 200+ student community).  
-Past backend developer at UOWD Tech Club.
+Past backend developer at UOWD Tech Club. 
+Completed Harvard CS50 - Python course successfully.
+Part of the Kode With Klossy Data Science Summer Camp 2023.
 
 
 <details>
