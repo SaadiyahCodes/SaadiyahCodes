@@ -82,7 +82,8 @@ i enjoy:</br>
 **Geospatial ML Data Pipeline** *(Data Engineering Intern @ FortyGuard)*  
 Built the training-data pipeline for a temperature-downscaling model: 9 raster/vector data sources processed with DuckDB, Dask, Zarr and AWS.
 
-**Data Analysis Project** — *coming soon: Power BI dashboard*
+**Data Analysis Project** — [Job Market Analysis](https://github.com/SaadiyahCodes/jobmarket-data-analysis)
+A complete data analysis workflow from requirements analysis, data ingestion using API, cleaning & processing (Python), analysis and visualization (Power BI).
 
 ### Projects I've Built
 
