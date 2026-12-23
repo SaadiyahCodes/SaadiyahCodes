@@ -95,7 +95,7 @@ A complete data analysis workflow from requirements analysis, data ingestion usi
 
 Founded and led the **UOWD Life Skills Society** (30+ member team, 200+ student community).  
 Past backend developer at UOWD Tech Club. 
-Completed Harvard CS50 - Python course successfully.
+Completed Harvard CS50 - Python course successfully.  
 Part of the Kode With Klossy Data Science Summer Camp 2023.
 
 
