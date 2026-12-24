@@ -29,17 +29,6 @@ i enjoy:</br>
 
 ### Languages & Tools
 
-**Data Engineering**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Dask-FC6E6B?style=for-the-badge&logo=dask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Zarr-1f6feb?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Prefect-070E10?style=for-the-badge&logo=prefect&logoColor=white"/>
-</p>
-
 **Data Analysis**
 
 <p align="left">
@@ -50,6 +39,17 @@ i enjoy:</br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" alt="mysql"/>
   <img src="https://img.icons8.com/color/48/000000/power-bi.png" width="40" alt="power bi"/>
   <img src="https://img.icons8.com/color/48/000000/ms-excel.png" width="40" alt="excel"/>
+</p>
+
+**Data Engineering**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Dask-FC6E6B?style=for-the-badge&logo=dask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Zarr-1f6feb?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Prefect-070E10?style=for-the-badge&logo=prefect&logoColor=white"/>
 </p>
 
 **Cloud & Infra**
